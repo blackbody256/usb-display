@@ -1,0 +1,7 @@
+{
+  "uuid": "usb-display@usbdisplay.dev",
+  "name": "USB Display pointer helper",
+  "description": "Reports the mouse pointer position to the USB Display streamer while it runs, so the tablet can draw a smooth cursor. GNOME 50 doesn't draw the cursor into virtual monitors.",
+  "shell-version": ["50"],
+  "version": 1
+}

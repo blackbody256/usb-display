@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=USB Display
+Comment=Use your Galaxy Tab as a second screen over USB
+Exec=@EXEC@
+Icon=dev.usbdisplay.UsbDisplay
+Terminal=false
+Categories=Utility;GTK;
+Keywords=tablet;monitor;display;screen;second;extend;samsung;
+StartupNotify=true
